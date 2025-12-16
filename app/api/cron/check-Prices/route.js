@@ -1,12 +1,6 @@
 import { createClient } from "@/utils/supabase/server";
 import { NextResponse } from "next/server";
 
-export async function GET() {
-  return NextResponse.json({
-    message: "price check endpoint is working",
-  });
-}
-
 export async function POST(request) {
   try {
     const authHeader = request.headers.get("authorization");
